@@ -4,8 +4,6 @@
 
 <p align="center">
   <img alt="Episodes" src="https://img.shields.io/badge/episodes-70-E04630?style=for-the-badge">
-  <img alt="Phases" src="https://img.shields.io/badge/phases-7-3270E0?style=for-the-badge">
-  <img alt="Format" src="https://img.shields.io/badge/format-whiteboard%20PNG-2EA050?style=for-the-badge">
   <a href="https://www.instagram.com/sujoykg/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-@SujoyKG-C13584?style=for-the-badge&logo=instagram&logoColor=white"></a>
   <a href="https://github.com/TheByteCodeHQ"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-TheByteCodeHQ-181717?style=for-the-badge&logo=github"></a>
 </p>
