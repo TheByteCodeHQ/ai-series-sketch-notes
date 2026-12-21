@@ -10,11 +10,19 @@
 
 > **From "What is an LLM?" to "Where do I start learning AI?"**: one whiteboard per concept, no jargon wall, no fluff.
 
+## 🎬 Watch the complete series on Instagram
+
+Every sketch note here is one episode of the **SujoyKG AI Series**. All **70 episodes are available as videos on Instagram**: watch the explainer, then keep the sketch note from this repo as your quick revision sheet.
+
+<p align="center">
+  <a href="https://www.instagram.com/sujoykg/"><img alt="Watch the full AI series on Instagram" src="https://img.shields.io/badge/Watch%20the%20complete%20AI%20series%20on%20Instagram-@SujoyKG-C13584?style=for-the-badge&logo=instagram&logoColor=white"></a>
+</p>
+
 ## Why this series
 
 AI is moving fast, and most explanations are either too shallow or too dense. Each sketch note in the **SujoyKG AI Series** breaks one idea into a single visual page you can read in a minute and remember for a long time.
 
-- **70 episodes** across **7 phases**, from basics to frontier topics
+- **70 episodes** across **7 phases**, from basics to frontier topics, each with a video on Instagram and a sketch note here
 - **One concept per image**, in a consistent whiteboard style
 - **Built for builders**: engineers, QA and automation folks, cloud and DevOps practitioners, and anyone starting out with AI
 
