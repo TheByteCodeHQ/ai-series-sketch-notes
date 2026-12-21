@@ -30,14 +30,16 @@ AI is moving fast, and most explanations are either too shallow or too dense. Ea
 
 <table>
   <tr>
-    <td align="center"><a href="images/01_LLM_whiteboard.png"><img src="images/01_LLM_whiteboard.png" width="100%" alt="Ep 01: LLM"></a><br><sub><b>Ep 01 · LLM</b></sub></td>
-    <td align="center"><a href="images/05_RAG_whiteboard.png"><img src="images/05_RAG_whiteboard.png" width="100%" alt="Ep 05: RAG"></a><br><sub><b>Ep 05 · RAG</b></sub></td>
-    <td align="center"><a href="images/12_Transformer_Architecture_whiteboard.png"><img src="images/12_Transformer_Architecture_whiteboard.png" width="100%" alt="Ep 12: Transformer Architecture"></a><br><sub><b>Ep 12 · Transformer Architecture</b></sub></td>
+    <td align="center" width="50%"><a href="images/01_LLM_whiteboard.png"><img src="images/01_LLM_whiteboard.png" width="100%" alt="Ep 01: LLM"></a><br><sub><b>Ep 01 · LLM</b></sub></td>
+    <td align="center" width="50%"><a href="images/05_RAG_whiteboard.png"><img src="images/05_RAG_whiteboard.png" width="100%" alt="Ep 05: RAG"></a><br><sub><b>Ep 05 · RAG</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><a href="images/31_AI_Agent_whiteboard.png"><img src="images/31_AI_Agent_whiteboard.png" width="100%" alt="Ep 31: AI Agent: Planning, Tools, Actions"></a><br><sub><b>Ep 31 · AI Agent: Planning, Tools, Actions</b></sub></td>
-    <td align="center"><a href="images/34_MCP_Explained_whiteboard.png"><img src="images/34_MCP_Explained_whiteboard.png" width="100%" alt="Ep 34: MCP Explained"></a><br><sub><b>Ep 34 · MCP Explained</b></sub></td>
-    <td align="center"><a href="images/47_Prompt_Injection_whiteboard.png"><img src="images/47_Prompt_Injection_whiteboard.png" width="100%" alt="Ep 47: Prompt Injection"></a><br><sub><b>Ep 47 · Prompt Injection</b></sub></td>
+    <td align="center" width="50%"><a href="images/12_Transformer_Architecture_whiteboard.png"><img src="images/12_Transformer_Architecture_whiteboard.png" width="100%" alt="Ep 12: Transformer Architecture"></a><br><sub><b>Ep 12 · Transformer Architecture</b></sub></td>
+    <td align="center" width="50%"><a href="images/31_AI_Agent_whiteboard.png"><img src="images/31_AI_Agent_whiteboard.png" width="100%" alt="Ep 31: AI Agent: Planning, Tools, Actions"></a><br><sub><b>Ep 31 · AI Agent: Planning, Tools, Actions</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="images/34_MCP_Explained_whiteboard.png"><img src="images/34_MCP_Explained_whiteboard.png" width="100%" alt="Ep 34: MCP Explained"></a><br><sub><b>Ep 34 · MCP Explained</b></sub></td>
+    <td align="center" width="50%"><a href="images/47_Prompt_Injection_whiteboard.png"><img src="images/47_Prompt_Injection_whiteboard.png" width="100%" alt="Ep 47: Prompt Injection"></a><br><sub><b>Ep 47 · Prompt Injection</b></sub></td>
   </tr>
 </table>
 
