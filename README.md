@@ -185,4 +185,17 @@ If this helped you, give the repo a ⭐ so more people can find it.
 
 You are welcome to read, share and link to these sketch notes. When you share them, please credit **TheByteCodeHQ / @SujoyKG** and do not re-upload them as your own work. For any other use, reach out on Instagram.
 
+---
+
+<p align="center">
+  <a href="https://www.instagram.com/sujoykg/">
+    <img src="assets/footer.png" alt="TheByteCodeHQ · SujoyKG AI Series · Follow @SujoyKG on Instagram" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.instagram.com/sujoykg/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-@SujoyKG-C13584?style=flat-square&logo=instagram&logoColor=white"></a>
+  <a href="https://github.com/TheByteCodeHQ"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-TheByteCodeHQ-181717?style=flat-square&logo=github"></a>
+</p>
+
 <p align="center"><sub>© TheByteCodeHQ · SujoyKG AI Series</sub></p>
