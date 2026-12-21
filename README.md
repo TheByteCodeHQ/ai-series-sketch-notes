@@ -192,4 +192,4 @@ You are welcome to read, share and link to these sketch notes. When you share th
   <a href="https://github.com/TheByteCodeHQ"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-TheByteCodeHQ-181717?style=flat-square&logo=github"></a>
 </p>
 
-<p align="center"><sub>© TheByteCodeHQ · SujoyKG AI Series</sub></p>
+<p align="center"><sub>© TheByteCodeHQ · <a href="https://www.instagram.com/sujoykg/">SujoyKG AI Series</a></sub></p>
